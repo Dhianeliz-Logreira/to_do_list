@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To do list</title>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600&family=Fredoka+One&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600&family=Fredoka:wght@300;400;500&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="contenedor">
+        <h1>TO DO LIST</h1>
+
+        <form id="formulario-tarea" aria-label="Formulario para agregar tareas">
+            <input 
+            type="text"
+            id="input-tarea"
+            placeholder="Escribí tu tarea"
+            required
+            aria-label="Ingresar tarea"
+            >
+            <button type="submit">Agregar</button>
+        </form>
+
+        <section>
+            <h2>Tareas por hacer</h2>
+            <ul id="lista-pendientes" aria-live="polite"></ul>
+        </section>
+
+        <section>
+            <h2>Tareas completadas</h2>
+            <ul id="lista-completadas" aria-live="polite"></ul>
+            <button id="toggle-completadas">Ocultar realizadas</button>
+        </section>
+
+        <p id="contador"></p>
+        
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>
